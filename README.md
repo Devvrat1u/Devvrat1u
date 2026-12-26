@@ -74,14 +74,6 @@ A Java Spring Boot project exploring AI-powered backend features using Spring AI
 
 ## 📊 GitHub Statistics
 
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Devvrat1u&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="GitHub Stats" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devvrat1u&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages" />
-
-  <br/>
-
   <img width="70%" src="https://streak-stats.demolab.com/?user=Devvrat1u&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
